@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.10.18">
+<meta name="generator" content="quarto-1.10.19">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -42,7 +42,7 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
 <link href="site_libs/bootstrap/bootstrap-172ba59bd5e0b52282274ba0c0cc16fc.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
@@ -148,7 +148,7 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#party-vote-and-seats" id="toc-party-vote-and-seats" class="nav-link active" data-scroll-target="#party-vote-and-seats">Party Vote and Seats</a></li>
+  <li><a href="#overall-result" id="toc-overall-result" class="nav-link active" data-scroll-target="#overall-result">Overall Result</a></li>
   <li><a href="#candidate-vote" id="toc-candidate-vote" class="nav-link" data-scroll-target="#candidate-vote">Candidate Vote</a>
   <ul class="collapse">
   <li><a href="#individual-candidates" id="toc-individual-candidates" class="nav-link" data-scroll-target="#individual-candidates">Individual Candidates</a></li>
@@ -178,58 +178,59 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p><i>This will be added to and updated once final results are released</i></p>
+<p><i>Last Updated: 29 November 2026</i></p>
 <p>My <a href="nz.html"> model </a> for the 2026 New Zealand general election predicted both the party vote nationwide and the candidate vote in each electorate.</p>
-<section id="party-vote-and-seats" class="level1">
-<h1>Party Vote and Seats</h1>
-<p>Both major parties did better than expected, getting 5% more of the party vote than expected. NZF and ACT won 12 and 13 seats as we predicted. The Greens and Opportunity both underperformed.</p>
-<p>We predicted a 65-63 lead for the Opposition (Labour+Greens+Opportunity+TPM) over the government (National+ACT+NZF). The preliminary result is 64-67, with 3 more overhangs than we forecast.</p>
-<p>We predicted a 51.0%-47.3% lead for the Opposition in terms of party votes. The preliminary result is a narrow 49.9%-49.2% plurality for the current government, but the special votes may well reverse this.</p>
+<section id="overall-result" class="level1">
+<h1>Overall Result</h1>
+<p>Both major parties did better than expected, better them getting 3% more of the party vote than expected. NZF and ACT won 12 and 13 seats as we predicted. The Greens and Opportunity both underperformed by one seat, but TPM won one more electorate than forecast.</p>
+<p>We predicted a 65-63 lead for the Opposition (Labour+Greens+Opportunity+TPM) over the government (National+ACT+NZF). The final result is a 65-65 tie between the blocs.</p>
+<p>We predicted a 51.0%-47.3% lead for the Opposition in terms of party votes. The actual result was 50.6%-48.5%.</p>
 </section>
 <section id="candidate-vote" class="level1">
 <h1>Candidate Vote</h1>
-<p>Overall we got 64/71 of the electorates correct.</p>
+<p>Overall we got 63/71 of the electorates correct.</p>
 <ul>
 <li>The four way race of <strong>Te Tai Tokerau</strong> was unexpectedly won by Aperahama Edwards of Te Pāti Māori, rather than Labour’s candidate.</li>
-<li>In <strong>Mt Roskill</strong>, Michael Wood (Labour) outperformed by just enough to take back the seat.</li>
+<li>In <strong>Mt Roskill</strong>, the model slightly underestimated both the Labour party vote and Michael Wood’s candidate vote.</li>
+<li>In <strong>Hamilton East</strong> and <strong>Wairarapa</strong> Georgie Dansey and Kieran McAnulty (Labour) outperformed expectations to defeat National incumbents.</li>
 <li>In <strong>East Cape</strong> and <strong>West Coast-Tasman</strong>, National held on by sizable margins in spite of our forecast that they were slight underdogs in both seats.</li>
 <li>In <strong>Kapiti</strong>, Tim Costley (National) held on in contrast to our prediction.</li>
-<li>In <strong>Wellington Bays</strong>, Craig Renney (Labour) proved a stronger challenger than expected to Julie Anne Genter (Greens).</li>
 <li>In <strong>Nelson</strong>, Blair Cameron (National) pulled off a major upset to narrowly flip the seat.</li>
 </ul>
-<p>To estimate the candidate vote in each electorate, the model first estimates the party vote in the electorate. Then the split vote is estimated. The estimate depends on if there is an incumbent seeking re-election, the margin between National and Labour in 2023, and whether the Greens, NZF and ACT ran candidates. The past performance of individual candidates was not considered. We did however make special adjustments to Northland, Mt Albert, Christchurch Central and Dunedin. These adjustments are <strong>not</strong> applied to the analysis that follows.</p>
-<!-- For example, in Hamilton East, where there was no Green candidate, 72.7% <i>of Green party voters</i> were projected to vote for the Labour candidate, versus 13.5% for the National candidate. Next door in Hamilton West, where there was a Green candidate, 32.2% are expected to make two Green ticks, leaving less for the National and Labour candidates- 9.4% and 52.0% respectively. -->
-<p>Of course the model isn’t perfect, and in particular it did not account for Opportunity, who are lumped into “Other”. The estimates of party vote by electorate were not particularly accurate, but if we tell the model the true party vote in each electorate we can assess the split vote aspect of the model. We focus on the 59 general seats won by National or Labour in 2023. The National-Labour margin was on average 1.0% bluer than predicted, and the mean absolute error was 3.7%. Kapiti, East Cape and West Coast-Tasman are now correctly predicted, indicating that our party vote estimates were too favourable to the left. Mt Roskill and Nelson are still wrongly predicted, but cancel each other out.</p>
+<p>To estimate the candidate vote in each electorate, the model first estimated the party vote in the electorate. Then the split vote was estimated. The first stage was not particularly accurate and nor did it make predictions for Opportunity, who were lumped into “Other”. The Māori electorates were all much more left-leaning than we predicted, and as a consequence the general electorates were more right-leaning. Despite our modelling errors, there are some visible regional trends. All the general electorates where the left exceeded our party vote forecast by more than 0.1% were in Auckland, particularly in fast-growing north-west and south-east suburbs, and Hamilton. The right had their best performances versus our model in West Coast-Tasman, Coromandel and Northland, all areas where mining is important.</p>
+<p>However we are satisfied with the model for vote splitting, though we will have to wait for the Split Vote Reports to make a definitive judgement. These estimate took into consideration on if there is an incumbent seeking re-election, the margin between National and Labour in 2023, and whether the Greens, NZF and ACT ran candidates. The past performance of individual candidates was not considered. We did however make special adjustments to Northland, Mt Albert, Christchurch Central, Dunedin and the Māori electorates. These adjustments are <strong>not</strong> applied to the analysis that follows.</p>
+<p>We analyse the split vote model by calculating its prediction <em>if the true party vote was known</em>. We focus on the 59 general seats won by National or Labour in 2023. The National-Labour margin was on average 1.0% bluer than predicted, and the mean absolute error was 3.6%. Kapiti, East Cape and West Coast-Tasman are now correctly predicted, indicating that our party vote estimates there were too favourable for the left. The opposite is true in Mt Roskill. That leaves Hamilton East, Nelson, and Wairarapa incorrectly predicted. In the latter, our model did not consider that McAnulty was a former incumbent and thus had an advantage over a generic Labour challenger to an incumbent National electorate MP.</p>
 <!-- ![Predicted versus actual National-Labour margin, using the actual Party Vote](plots/Review2A.jpeg) -->
 <iframe src="plots/Review2A_Interactive.html" style="width: 80%; border: none;" height="500" scrolling="no"></iframe>
 <section id="individual-candidates" class="level2">
 <h2 class="anchored" data-anchor-id="individual-candidates">Individual Candidates</h2>
-<p>Any difference between these estimates is modelling error plus the (lack of) popularity of individual candidates. We’re confident enough in the model that any discrepancy of more than about 2% can be attributed to the strengths of the candidates.</p>
-<p>We focus again on the same 59 seats and exclude the others. In the Māori electorates, the candidate vote only strategy of TPM makes things more complicated this year, and there isn’t enough historical data for the ACT and Green held electorates. The biggest overperformers for National based on preliminary results are:</p>
+<p>Any difference between actual candidate votes and the estimates given the true party vote is modelling error plus the (lack of) popularity of individual candidates. We’re confident enough in the model that any discrepancy of more than about 2% can be attributed to the strengths of the candidates (with the possible exception of former electorate MPs seeking to win back their old seat).</p>
+<p>We focus again on the same 59 seats and exclude the others. In the Māori electorates, the candidate vote only strategy of TPM makes things more complicated this year, and there isn’t enough historical data for the ACT and Green held electorates. The biggest overperformers for National were:</p>
 <ul>
-<li>James Meager, +11.8% in Rangitata</li>
-<li>Erica Stanford, +7.9% in East Coast Bays</li>
-<li>Blair Cameron, +7.6% in Nelson</li>
+<li>James Meager, +10.9% in Rangitata</li>
+<li>Blair Cameron, +6.9% in Nelson</li>
+<li>Chris Bishop, +6.3% in Hutt South</li>
 </ul>
 <p>For Labour the three biggest overperformers are:</p>
 <ul>
-<li>Kieran McAnulty, +8.7% in Wairarapa</li>
-<li>Shanan Halbert, +7.2% in Northcote</li>
-<li>Chris Hipkins, +6.6% in Remutaka</li>
+<li>Kieran McAnulty, +7.8% in Wairarapa</li>
+<li>Shanan Halbert, +5.8% in Northcote</li>
+<li>Gary Payinda, +5.6% in Whangārei</li>
 </ul>
-<p>The seven strongest performers of the other parties are listed below. The first two ran “Two Ticks Green” campaigns. They overperformed in comparison to an “average” Green party candidate, but did not do as well as previous Two Ticks Green campaigns.</p>
+<p>The seven strongest performers from the Greens and NZF are listed below. The first two ran “Two Ticks Green” campaigns. They overperformed in comparison to an “average” Green party candidate, but did not do as well as previous Two Ticks Green campaigns.</p>
 <ul>
-<li>Francisco Hernandez (Greens), +8.6% in Dunedin</li>
-<li>Kahu Carter (Greens), +7.4% in Christchurch Central</li>
-<li>Esther Tofilau Tevaga (NZF), +6.7% in Manurewa</li>
-<li>Shane Jones (NZF), +6.3% in Northland</li>
-<li>Craig Pauling (Greens), +4.6% in Banks Peninsula</li>
-<li>Mike Davidson (Greens), +4.3% in Ilam</li>
-<li>Andrew Hoggard (ACT), +4.1% in Rangītikei</li>
+<li>Francisco Hernandez (Greens), +8.9% in Dunedin</li>
+<li>Kahu Carter (Greens), +7.8% in Christchurch Central</li>
+<li>Esther Tofilau Tevaga (NZF), +6.1% in Manurewa</li>
+<li>Shane Jones (NZF), +6.0% in Northland</li>
+<li>Mark Patterson (NZF), +5.5% in Taieri</li>
+<li>Craig Pauling (Greens), +5.3% in Banks Peninsula</li>
+<li>Mike Davidson (Greens), +4.5% in Ilam</li>
 </ul>
+<p>The strongest ACT candidate was Andrew Hoggard, who overperformed by 4.0% in Rangītikei.</p>
 <p>The interactive feature below shows the individual over- or under- performances for the candidates in each electorate.</p>
 <iframe src="plots/cands.html" style="width: 90%; border: none;" height="683" scrolling="no"></iframe>
-<p>A final sanity check comes from looking at the correlations in the discrepancies for different parties. The strongest correlation is between National and NZF (-0.692), indicating that a stronger performance for one is associated with a weaker performance for the other. The next two most correlated parties are Labour/Greens (-0.618) and National/ACT (-0.546). All these make sense considering they are largely competing for the same pool of voters. Pairs of parties with different voter bases, such as the Greens and NZF, or Labour and ACT, have correlations closer to zero.</p>
+<p>A final sanity check comes from looking at the correlations in the discrepancies for different parties. The strongest correlation is between National and NZF (-0.653), indicating that a stronger performance for one is associated with a weaker performance for the other. The next two most correlated parties are Labour/Greens (-0.630) and National/ACT (-0.546). All these make sense considering they are largely competing for the same pool of voters. Pairs of parties with different voter bases, such as the Greens and NZF, or Labour and ACT, have correlations closer to zero.</p>
 
 
 </section>
